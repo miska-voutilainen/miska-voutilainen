@@ -21,7 +21,7 @@
 | **[Urapolku](https://urapolku.fi/)** | AI career guidance for Finnish students | Next.js · PostgreSQL · AWS |
 | **[Lightfoot](https://github.com/miska-voutilainen/lightfoot)** | Cuts AI coding token burn by ~30% | Python |
 | **[Laajenna](https://laajenna.fi/)** | Digital solutions for Finnish businesses | React · Netlify |
-| **[Hackjunction](https://www.hackjunction.com/)** | Junction 2026 hackathon build, release 15.11 | TBA |
+| **[Hackjunction](https://countersign-junction.com/)** | Junction 2026 hackathon build | TypeScript · Vercel |
 
 ### Shipped
 
