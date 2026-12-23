@@ -27,8 +27,15 @@
 
 | Project<img src="spacer.png" width="240" height="1" align="right"> | About<img src="spacer.png" width="520" height="1" align="right"> | Stack<img src="spacer.png" width="420" height="1" align="right"> |
 | :--- | :--- | :--- |
+| **[saidso](https://github.com/saidso-tool/saidso)** | Catches AI coding agents cutting corners | Rust · GitHub Actions |
 | **[WCAG Scan](https://www.wcag-scan.com/)** | Accessibility audits with AI-written fixes | AWS CDK · Fargate · Bedrock |
 | **[XR Smart Room](https://claude.ai/artifact/Q3XCy35p5ewCaEMtKyDdF6)** | VR digital twin of a KNX smart-building lab | Unity · Python · Blender |
+
+### Research
+
+| Paper<img src="spacer.png" width="240" height="1" align="right"> | About<img src="spacer.png" width="520" height="1" align="right"> | Published<img src="spacer.png" width="420" height="1" align="right"> |
+| :--- | :--- | :--- |
+| **[How AI coding agents fail](https://doi.org/10.5281/zenodo.25454587)** | Scoping review of how AI coding agents fail, and how well their failures can be detected. The research behind saidso | Zenodo preprint · 2026 |
 
 ---
 
