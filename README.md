@@ -19,7 +19,6 @@
 | **[Kiikari](https://getkiikari.com/)** | Automated investing on insider trades | Expo · Hono · AWS |
 | └&nbsp;API | Trade data and alerts for banks and investment firms | Hono · OpenAPI · AWS |
 | **[Urapolku](https://urapolku.fi/)** | AI career guidance for Finnish students | Next.js · PostgreSQL · AWS |
-| **[Lightfoot](https://github.com/miska-voutilainen/lightfoot)** | Cuts AI coding token burn by ~30% | Python |
 | **[Laajenna](https://laajenna.fi/)** | Digital solutions for Finnish businesses | React · Netlify |
 | **[Hackjunction](https://countersign-junction.com/)** | Junction 2026 hackathon build | TypeScript · Vercel |
 
@@ -28,6 +27,7 @@
 | Project<img src="spacer.png" width="240" height="1" align="right"> | About<img src="spacer.png" width="520" height="1" align="right"> | Stack<img src="spacer.png" width="420" height="1" align="right"> |
 | :--- | :--- | :--- |
 | **[saidso](https://github.com/saidso-tool/saidso)** | Catches AI coding agents cutting corners | Rust · GitHub Actions |
+| **[Lightfoot](https://github.com/miska-voutilainen/lightfoot)** | Cuts AI coding token burn by ~30% | Python |
 | **[WCAG Scan](https://www.wcag-scan.com/)** | Accessibility audits with AI-written fixes | AWS CDK · Fargate · Bedrock |
 | **[XR Smart Room](https://claude.ai/artifact/Q3XCy35p5ewCaEMtKyDdF6)** | VR digital twin of a KNX smart-building lab | Unity · Python · Blender |
 
